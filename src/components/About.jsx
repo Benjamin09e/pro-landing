@@ -85,17 +85,17 @@ const About = () => {
               À propos de ProLanding
             </h2>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              ProLanding est née d'une vision simple : rendre l'excellence digitale accessible 
-              à toutes les entreprises, quelle que soit leur taille. Fondée en 2019 par une équipe 
-              de passionnés du web, notre agence s'est rapidement imposée comme un acteur 
+              ProLanding est née d'une vision simple : rendre l'excellence digitale accessible
+              à toutes les entreprises, quelle que soit leur taille. Fondée en 2019 par une équipe
+              de passionnés du web, notre agence s'est rapidement imposée comme un acteur
               incontournable du digital.
             </p>
             <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-              Aujourd'hui, avec plus de 500 projets réalisés et une équipe de 15 experts, 
-              nous continuons d'innover pour offrir à nos clients des solutions sur mesure 
+              Aujourd'hui, avec plus de 500 projets réalisés et une équipe de 15 experts,
+              nous continuons d'innover pour offrir à nos clients des solutions sur mesure
               qui dépassent leurs attentes.
             </p>
-            
+
             <div className="grid sm:grid-cols-3 gap-6">
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-2">500+</div>
